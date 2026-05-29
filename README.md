@@ -1,5 +1,7 @@
 # Simple Polymarket Bid Follower
 
+>If you want open source, contact to [S.E.I](https://t.me/@sei_dev)
+
 A high-performance Rust bot that:
 1. Discovers the active 15-minute BTC market.
 2. Listens to WebSocket price updates.
